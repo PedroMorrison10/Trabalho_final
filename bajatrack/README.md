@@ -47,8 +47,6 @@ COMO EXECUTAR
     DB_USER=bajatrack
     DB_PASSWORD=sua_senha
 
-O arquivo .gitignore ja ignora o .env, entao ele nao vai para o GitHub.
-
 6. Executar a aplicacao:
 
     python app.py
